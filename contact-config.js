@@ -5,5 +5,5 @@
 window.DREAM_MAKERS_CONTACT = {
   email: "",
   lineUrl: "",
-  lineLabel: "夢想成真創業所 LINE"
+  lineLabel: "夢想成真創業所 LINE",
 };

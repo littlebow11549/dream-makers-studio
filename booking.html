@@ -1,164 +1,243 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="zh-Hant">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="預約夢想成真創業所的創業診斷、創業陪跑、品牌設計與團體服服務。">
-  <title>預約與聯絡｜夢想成真創業所</title>
-  <link rel="stylesheet" href="styles.css">
-</head>
-<body id="top" class="booking-page">
-  <div class="topbar">
-    <div class="shell topbar-inner">
-      <span>預約前不需要準備完整企劃書</span>
-      <a href="index.html">返回品牌首頁</a>
-    </div>
-  </div>
-
-  <header class="site-header">
-    <div class="shell nav-wrap">
-      <a class="brand" href="index.html">
-        <span class="brand-mark" aria-hidden="true">DM</span>
-        <span><strong>夢想成真創業所</strong><small>Dream Makers Studio</small></span>
-      </a>
-      <a class="button button-primary header-action" href="#booking-form">開始預約</a>
-    </div>
-  </header>
-
-  <main>
-    <section class="booking-hero">
-      <div class="shell booking-hero-grid">
-        <div>
-          <p class="eyebrow">BOOKING & CONTACT</p>
-          <h1>選一個你方便的時間，<br>讓我們先理解你現在卡在哪裡。</h1>
-          <p>填寫後會產生一份完整預約訊息。你可以複製保存，或在正式聯絡資料設定後直接透過 LINE、Email 送出。</p>
-        </div>
-        <div class="booking-reminder">
-          <strong>預約流程</strong>
-          <ol>
-            <li>填寫預約需求與希望時段</li>
-            <li>傳送整理好的預約訊息</li>
-            <li>雙方確認時間與付款方式</li>
-            <li>收到正式會議通知</li>
-          </ol>
-        </div>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="預約夢想成真創業所的創業診斷、創業陪跑、品牌設計與團體服服務。"
+    />
+    <title>預約與聯絡｜夢想成真創業所</title>
+    <link rel="icon" href="網站素材/品牌徽章_128.png" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body id="top" class="booking-page">
+    <div class="topbar">
+      <div class="shell topbar-inner">
+        <span>預約前不需要準備完整企劃書</span>
+        <a href="index.html">返回品牌首頁</a>
       </div>
-    </section>
+    </div>
 
-    <section class="section booking-form-section">
-      <div class="shell booking-layout">
-        <aside>
-          <p class="section-kicker">Before Booking</p>
-          <h2>先選擇現在最需要的協助。</h2>
-          <div class="booking-service-note">
-            <strong>90 分鐘創業診斷</strong>
-            <p>適合方向混亂、需要先看清楚下一步的人。</p>
-            <a href="startup-questionnaire.html">先填會前問卷 →</a>
-          </div>
-          <div class="booking-service-note">
-            <strong>先參加免費活動</strong>
-            <p>如果還不確定是否需要一對一服務，可以先登記創業健檢工作坊。</p>
-            <a href="workshop.html">登記首場通知 →</a>
-          </div>
-          <div class="booking-service-note">
-            <strong>30 天創業啟動</strong>
-            <p>適合已決定開始，需要陪著完成第一版的人。</p>
-          </div>
-          <div class="booking-service-note">
-            <strong>品牌與製作需求</strong>
-            <p>適合需要 Logo、網站、宣傳素材或團體服的人。</p>
-            <a href="pricing.html">查看服務與價格 →</a>
-          </div>
-        </aside>
+    <header class="site-header">
+      <div class="shell nav-wrap">
+        <a class="brand" href="index.html">
+          <span class="brand-mark" aria-hidden="true">DM</span>
+          <span
+            ><strong>夢想成真創業所</strong
+            ><small>Dream Makers Studio</small></span
+          >
+        </a>
+        <a class="button button-primary header-action" href="#booking-form"
+          >開始預約</a
+        >
+      </div>
+    </header>
 
-        <form id="booking-form" class="booking-form">
-          <div class="field-grid two-columns">
-            <label>姓名或稱呼
-              <input id="booking-name" type="text" required placeholder="如何稱呼你">
-            </label>
-            <label>方便回覆的聯絡方式
-              <input id="booking-contact" type="text" required placeholder="LINE、Email 或電話">
-            </label>
-          </div>
-
-          <label>希望預約的服務
-            <select id="booking-service" required>
-              <option value="">請選擇</option>
-              <option>90 分鐘創業診斷｜種子體驗 NT$1,980</option>
-              <option value="30days">30 天創業啟動陪跑｜種子夥伴 NT$12,800</option>
-              <option>品牌與多媒體設計｜需求討論</option>
-              <option>團體服與品牌服飾｜需求討論</option>
-              <option>還不確定，希望獲得建議</option>
-            </select>
-          </label>
-
-          <div class="field-grid two-columns">
-            <label>第一希望日期
-              <input id="booking-date-1" type="date" required>
-            </label>
-            <label>第一希望時段
-              <select id="booking-time-1" required>
-                <option value="">請選擇</option>
-                <option>上午 09:00–12:00</option>
-                <option>下午 13:00–17:00</option>
-                <option>晚上 18:00–21:00</option>
-              </select>
-            </label>
-            <label>第二希望日期
-              <input id="booking-date-2" type="date" required>
-            </label>
-            <label>第二希望時段
-              <select id="booking-time-2" required>
-                <option value="">請選擇</option>
-                <option>上午 09:00–12:00</option>
-                <option>下午 13:00–17:00</option>
-                <option>晚上 18:00–21:00</option>
-              </select>
-            </label>
-          </div>
-
-          <label>目前最想解決的問題
-            <textarea id="booking-challenge" rows="4" required placeholder="請聚焦描述一個最影響你前進的問題"></textarea>
-          </label>
-
-          <label>其他需要事先知道的事項
-            <textarea id="booking-note" rows="3" placeholder="例如：無法使用特定會議軟體、希望的溝通方式"></textarea>
-          </label>
-
-          <label class="consent-field">
-            <input id="booking-consent" type="checkbox" required>
-            <span>我了解送出預約需求不代表預約成立，仍需等待時間、服務內容與付款方式確認。</span>
-          </label>
-
-          <button class="button button-primary questionnaire-submit" type="submit">產生預約訊息</button>
-        </form>
-
-        <section id="booking-result" class="questionnaire-result booking-result" hidden aria-live="polite">
+    <main>
+      <section class="booking-hero">
+        <div class="shell booking-hero-grid">
           <div>
-            <p class="section-kicker">Booking Request</p>
-            <h2>預約訊息已整理完成</h2>
-            <p>請先檢查內容，再選擇下方聯絡方式。</p>
+            <p class="eyebrow">BOOKING &amp; CONTACT</p>
+            <h1>選一個你方便的時間，<br />讓我們先理解你現在卡在哪裡。</h1>
+            <p>
+              填寫後會產生一份完整預約訊息。你可以複製保存，或在正式聯絡資料設定後直接透過
+              LINE、Email 送出。
+            </p>
           </div>
-          <pre id="booking-summary"></pre>
-          <div class="result-actions">
-            <button id="copy-booking" class="button button-primary" type="button">複製預約訊息</button>
-            <a id="email-booking" class="button button-dark contact-action" href="#" hidden>使用 Email 寄出</a>
-            <a id="line-booking" class="button button-dark contact-action" href="#" target="_blank" rel="noopener" hidden>開啟 LINE</a>
+          <div class="booking-reminder">
+            <strong>預約流程</strong>
+            <ol>
+              <li>填寫預約需求與希望時段</li>
+              <li>傳送整理好的預約訊息</li>
+              <li>雙方確認時間與付款方式</li>
+              <li>收到正式會議通知</li>
+            </ol>
           </div>
-          <p id="booking-status" class="questionnaire-status" role="status"></p>
-          <div id="contact-pending" class="contact-pending">
-            品牌 LINE 與 Email 尚未填入網站設定。目前請先複製訊息保存；設定完成後，聯絡按鈕會自動出現。
-          </div>
-        </section>
-      </div>
-    </section>
-  </main>
+        </div>
+      </section>
 
-  <footer class="site-footer compact-footer">
-    <div class="shell footer-bottom">© 2026 夢想成真創業所｜預約與聯絡</div>
-  </footer>
+      <section class="section booking-form-section">
+        <div class="shell booking-layout">
+          <aside>
+            <p class="section-kicker">Before Booking</p>
+            <h2>先選擇現在最需要的協助。</h2>
+            <div class="booking-service-note">
+              <strong>90 分鐘創業診斷</strong>
+              <p>適合方向混亂、需要先看清楚下一步的人。</p>
+              <a href="startup-questionnaire.html">先填會前問卷 →</a>
+            </div>
+            <div class="booking-service-note">
+              <strong>先參加免費活動</strong>
+              <p>如果還不確定是否需要一對一服務，可以先登記創業健檢工作坊。</p>
+              <a href="workshop.html">登記首場通知 →</a>
+            </div>
+            <div class="booking-service-note">
+              <strong>30 天創業啟動</strong>
+              <p>適合已決定開始，需要陪著完成第一版的人。</p>
+            </div>
+            <div class="booking-service-note">
+              <strong>品牌與製作需求</strong>
+              <p>適合需要 Logo、網站、宣傳素材或團體服的人。</p>
+              <a href="pricing.html">查看服務與價格 →</a>
+            </div>
+          </aside>
 
-  <script src="contact-config.js"></script>
-  <script src="script.js"></script>
-</body>
+          <form id="booking-form" class="booking-form">
+            <div class="field-grid two-columns">
+              <label
+                >姓名或稱呼
+                <input
+                  id="booking-name"
+                  type="text"
+                  required
+                  placeholder="如何稱呼你"
+                />
+              </label>
+              <label
+                >方便回覆的聯絡方式
+                <input
+                  id="booking-contact"
+                  type="text"
+                  required
+                  placeholder="LINE、Email 或電話"
+                />
+              </label>
+            </div>
+
+            <label
+              >希望預約的服務
+              <select id="booking-service" required>
+                <option value="">請選擇</option>
+                <option>90 分鐘創業診斷｜種子體驗 NT$1,980</option>
+                <option value="30days">
+                  30 天創業啟動陪跑｜種子夥伴 NT$12,800
+                </option>
+                <option>品牌與多媒體設計｜需求討論</option>
+                <option>團體服與品牌服飾｜需求討論</option>
+                <option>還不確定，希望獲得建議</option>
+              </select>
+            </label>
+
+            <div class="field-grid two-columns">
+              <label
+                >第一希望日期
+                <input id="booking-date-1" type="date" required />
+              </label>
+              <label
+                >第一希望時段
+                <select id="booking-time-1" required>
+                  <option value="">請選擇</option>
+                  <option>上午 09:00–12:00</option>
+                  <option>下午 13:00–17:00</option>
+                  <option>晚上 18:00–21:00</option>
+                </select>
+              </label>
+              <label
+                >第二希望日期
+                <input id="booking-date-2" type="date" required />
+              </label>
+              <label
+                >第二希望時段
+                <select id="booking-time-2" required>
+                  <option value="">請選擇</option>
+                  <option>上午 09:00–12:00</option>
+                  <option>下午 13:00–17:00</option>
+                  <option>晚上 18:00–21:00</option>
+                </select>
+              </label>
+            </div>
+
+            <label
+              >目前最想解決的問題
+              <textarea
+                id="booking-challenge"
+                rows="4"
+                required
+                placeholder="請聚焦描述一個最影響你前進的問題"
+              ></textarea>
+            </label>
+
+            <label
+              >其他需要事先知道的事項
+              <textarea
+                id="booking-note"
+                rows="3"
+                placeholder="例如：無法使用特定會議軟體、希望的溝通方式"
+              ></textarea>
+            </label>
+
+            <label class="consent-field">
+              <input id="booking-consent" type="checkbox" required />
+              <span
+                >我了解送出預約需求不代表預約成立，仍需等待時間、服務內容與付款方式確認。</span
+              >
+            </label>
+
+            <button
+              class="button button-primary questionnaire-submit"
+              type="submit"
+            >
+              產生預約訊息
+            </button>
+          </form>
+
+          <section
+            id="booking-result"
+            class="questionnaire-result booking-result"
+            hidden
+            aria-live="polite"
+          >
+            <div>
+              <p class="section-kicker">Booking Request</p>
+              <h2>預約訊息已整理完成</h2>
+              <p>請先檢查內容，再選擇下方聯絡方式。</p>
+            </div>
+            <pre id="booking-summary"></pre>
+            <div class="result-actions">
+              <button
+                id="copy-booking"
+                class="button button-primary"
+                type="button"
+              >
+                複製預約訊息
+              </button>
+              <a
+                id="email-booking"
+                class="button button-dark contact-action"
+                href="#"
+                hidden
+                >使用 Email 寄出</a
+              >
+              <a
+                id="line-booking"
+                class="button button-dark contact-action"
+                href="#"
+                target="_blank"
+                rel="noopener"
+                hidden
+                >開啟 LINE</a
+              >
+            </div>
+            <p
+              id="booking-status"
+              class="questionnaire-status"
+              role="status"
+            ></p>
+            <div id="contact-pending" class="contact-pending">
+              品牌 LINE 與 Email
+              尚未填入網站設定。目前請先複製訊息保存；設定完成後，聯絡按鈕會自動出現。
+            </div>
+          </section>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer compact-footer">
+      <div class="shell footer-bottom">© 2026 夢想成真創業所｜預約與聯絡</div>
+    </footer>
+
+    <script src="contact-config.js"></script>
+    <script src="script.js"></script>
+  </body>
 </html>

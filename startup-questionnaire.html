@@ -1,169 +1,295 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="zh-Hant">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="夢想成真創業所｜90 分鐘創業診斷會前問卷">
-  <title>創業診斷會前問卷｜夢想成真創業所</title>
-  <link rel="stylesheet" href="styles.css">
-</head>
-<body id="top" class="questionnaire-page">
-  <div class="topbar">
-    <div class="shell topbar-inner">
-      <span>90 分鐘創業診斷｜會前準備</span>
-      <a href="startup-diagnosis.html">返回診斷方案</a>
-    </div>
-  </div>
-
-  <header class="site-header">
-    <div class="shell nav-wrap">
-      <a class="brand" href="index.html">
-        <span class="brand-mark" aria-hidden="true">DM</span>
-        <span><strong>夢想成真創業所</strong><small>Dream Makers Studio</small></span>
-      </a>
-      <a class="button button-primary header-action" href="#questionnaire">開始填寫</a>
-    </div>
-  </header>
-
-  <main>
-    <section class="questionnaire-hero">
-      <div class="shell questionnaire-hero-grid">
-        <div>
-          <p class="eyebrow">PRE-MEETING QUESTIONNAIRE</p>
-          <h1>先把現況說清楚，<br>讓 90 分鐘真正用在關鍵問題上。</h1>
-          <p>請依照現在真實的狀況回答，不需要寫得完美。完成後，網站會整理成一份可複製、列印的會前摘要。</p>
-        </div>
-        <aside>
-          <strong>填寫前提醒</strong>
-          <ul>
-            <li>建議預留 10–15 分鐘</li>
-            <li>資料只在目前瀏覽器中整理</li>
-            <li>不會自動傳送或上傳到外部</li>
-            <li>不知道的題目可以直接寫「尚未確定」</li>
-          </ul>
-        </aside>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="夢想成真創業所｜90 分鐘創業診斷會前問卷"
+    />
+    <title>創業診斷會前問卷｜夢想成真創業所</title>
+    <link rel="icon" href="網站素材/品牌徽章_128.png" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body id="top" class="questionnaire-page">
+    <div class="topbar">
+      <div class="shell topbar-inner">
+        <span>90 分鐘創業診斷｜會前準備</span>
+        <a href="startup-diagnosis.html">返回診斷方案</a>
       </div>
-    </section>
+    </div>
 
-    <section id="questionnaire" class="section questionnaire-section">
-      <div class="shell questionnaire-layout">
-        <nav class="questionnaire-progress" aria-label="問卷內容">
-          <span>01 基本資料</span>
-          <span>02 創業現況</span>
-          <span>03 客群與商品</span>
-          <span>04 資源與限制</span>
-          <span>05 診斷目標</span>
-        </nav>
+    <header class="site-header">
+      <div class="shell nav-wrap">
+        <a class="brand" href="index.html">
+          <span class="brand-mark" aria-hidden="true">DM</span>
+          <span
+            ><strong>夢想成真創業所</strong
+            ><small>Dream Makers Studio</small></span
+          >
+        </a>
+        <a class="button button-primary header-action" href="#questionnaire"
+          >開始填寫</a
+        >
+      </div>
+    </header>
 
-        <form id="diagnosis-questionnaire" class="questionnaire-form">
-          <fieldset>
-            <legend><span>01</span>基本資料</legend>
-            <div class="field-grid two-columns">
-              <label>姓名或稱呼
-                <input id="q-name" type="text" required placeholder="希望我們如何稱呼你">
-              </label>
-              <label>聯絡方式
-                <input id="q-contact" type="text" required placeholder="LINE ID、Email 或電話">
-              </label>
-            </div>
-            <label>目前的工作／身份
-              <input id="q-role" type="text" required placeholder="例如：上班族、接案設計師、甜點工作室經營者">
-            </label>
-          </fieldset>
-
-          <fieldset>
-            <legend><span>02</span>創業現況</legend>
-            <label>目前最接近哪個階段？
-              <select id="q-stage" required>
-                <option value="">請選擇</option>
-                <option>只有初步想法，尚未開始</option>
-                <option>正在準備商品或服務</option>
-                <option>已經開始接案或銷售</option>
-                <option>已穩定營運，希望改善品牌與成長</option>
-              </select>
-            </label>
-            <label>你想發展的事業或項目是什麼？
-              <textarea id="q-idea" rows="4" required placeholder="描述你想提供的商品、服務或想解決的問題"></textarea>
-            </label>
-            <label>為什麼想做這件事？
-              <textarea id="q-motivation" rows="4" required placeholder="可以談專長、經歷、理想生活或遇到的問題"></textarea>
-            </label>
-          </fieldset>
-
-          <fieldset>
-            <legend><span>03</span>客群與商品</legend>
-            <label>你目前認為最可能購買的人是誰？
-              <textarea id="q-customer" rows="3" required placeholder="例如：剛成立社團、需要少量團體服的大學生"></textarea>
-            </label>
-            <label>你預計提供什麼？目前價格是多少？
-              <textarea id="q-offer" rows="4" required placeholder="若尚未決定，請列出正在考慮的版本"></textarea>
-            </label>
-            <label>目前有哪些真實證據支持這個想法？
-              <textarea id="q-evidence" rows="4" placeholder="例如：有人詢問、曾經付費、問卷回覆、過去作品或相關經驗"></textarea>
-            </label>
-          </fieldset>
-
-          <fieldset>
-            <legend><span>04</span>資源與限制</legend>
-            <label>你已經擁有哪些資源？
-              <textarea id="q-resources" rows="4" required placeholder="專長、作品、人脈、設備、供應商、社群、資金等"></textarea>
-            </label>
-            <div class="field-grid two-columns">
-              <label>每週可投入時間
-                <input id="q-time" type="text" required placeholder="例如：每週 8 小時">
-              </label>
-              <label>目前可投入預算
-                <input id="q-budget" type="text" required placeholder="例如：NT$10,000">
-              </label>
-            </div>
-            <label>現在最大的限制或擔心是什麼？
-              <textarea id="q-limit" rows="4" required placeholder="時間、資金、家人、能力、客源、信心或其他因素"></textarea>
-            </label>
-          </fieldset>
-
-          <fieldset>
-            <legend><span>05</span>診斷目標</legend>
-            <label>這次最希望解決的一個核心問題
-              <textarea id="q-core" rows="4" required placeholder="只選一個最重要、最影響你前進的問題"></textarea>
-            </label>
-            <label>如果診斷有效，你希望接下來 30 天完成什麼？
-              <textarea id="q-goal" rows="4" required placeholder="請描述一個看得見、可以確認是否完成的成果"></textarea>
-            </label>
-            <label>還有什麼需要事先知道的背景？
-              <textarea id="q-note" rows="3" placeholder="選填"></textarea>
-            </label>
-          </fieldset>
-
-          <label class="consent-field">
-            <input id="q-consent" type="checkbox" required>
-            <span>我了解創業診斷提供的是方向整理與行動建議，不保證營收、投資或創業成果。</span>
-          </label>
-
-          <button class="button button-primary questionnaire-submit" type="submit">產生我的會前摘要</button>
-        </form>
-
-        <section id="questionnaire-result" class="questionnaire-result" hidden aria-live="polite">
+    <main>
+      <section class="questionnaire-hero">
+        <div class="shell questionnaire-hero-grid">
           <div>
-            <p class="section-kicker">Your Brief</p>
-            <h2>會前摘要已完成</h2>
-            <p>請先檢查內容，再複製給顧問或使用列印功能另存成 PDF。</p>
+            <p class="eyebrow">PRE-MEETING QUESTIONNAIRE</p>
+            <h1>先把現況說清楚，<br />讓 90 分鐘真正用在關鍵問題上。</h1>
+            <p>
+              請依照現在真實的狀況回答，不需要寫得完美。完成後，網站會整理成一份可複製、列印的會前摘要。
+            </p>
           </div>
-          <pre id="questionnaire-summary"></pre>
-          <div class="result-actions">
-            <button id="copy-questionnaire" class="button button-primary" type="button">複製摘要</button>
-            <button id="print-questionnaire" class="button button-outline" type="button">列印／存成 PDF</button>
-            <a class="button button-dark" href="booking.html">前往預約</a>
-          </div>
-          <p id="questionnaire-status" class="questionnaire-status" role="status"></p>
-        </section>
+          <aside>
+            <strong>填寫前提醒</strong>
+            <ul>
+              <li>建議預留 10–15 分鐘</li>
+              <li>資料只在目前瀏覽器中整理</li>
+              <li>不會自動傳送或上傳到外部</li>
+              <li>不知道的題目可以直接寫「尚未確定」</li>
+            </ul>
+          </aside>
+        </div>
+      </section>
+
+      <section id="questionnaire" class="section questionnaire-section">
+        <div class="shell questionnaire-layout">
+          <nav class="questionnaire-progress" aria-label="問卷內容">
+            <span>01 基本資料</span>
+            <span>02 創業現況</span>
+            <span>03 客群與商品</span>
+            <span>04 資源與限制</span>
+            <span>05 診斷目標</span>
+          </nav>
+
+          <form id="diagnosis-questionnaire" class="questionnaire-form">
+            <fieldset>
+              <legend><span>01</span>基本資料</legend>
+              <div class="field-grid two-columns">
+                <label
+                  >姓名或稱呼
+                  <input
+                    id="q-name"
+                    type="text"
+                    required
+                    placeholder="希望我們如何稱呼你"
+                  />
+                </label>
+                <label
+                  >聯絡方式
+                  <input
+                    id="q-contact"
+                    type="text"
+                    required
+                    placeholder="LINE ID、Email 或電話"
+                  />
+                </label>
+              </div>
+              <label
+                >目前的工作／身份
+                <input
+                  id="q-role"
+                  type="text"
+                  required
+                  placeholder="例如：上班族、接案設計師、甜點工作室經營者"
+                />
+              </label>
+            </fieldset>
+
+            <fieldset>
+              <legend><span>02</span>創業現況</legend>
+              <label
+                >目前最接近哪個階段？
+                <select id="q-stage" required>
+                  <option value="">請選擇</option>
+                  <option>只有初步想法，尚未開始</option>
+                  <option>正在準備商品或服務</option>
+                  <option>已經開始接案或銷售</option>
+                  <option>已穩定營運，希望改善品牌與成長</option>
+                </select>
+              </label>
+              <label
+                >你想發展的事業或項目是什麼？
+                <textarea
+                  id="q-idea"
+                  rows="4"
+                  required
+                  placeholder="描述你想提供的商品、服務或想解決的問題"
+                ></textarea>
+              </label>
+              <label
+                >為什麼想做這件事？
+                <textarea
+                  id="q-motivation"
+                  rows="4"
+                  required
+                  placeholder="可以談專長、經歷、理想生活或遇到的問題"
+                ></textarea>
+              </label>
+            </fieldset>
+
+            <fieldset>
+              <legend><span>03</span>客群與商品</legend>
+              <label
+                >你目前認為最可能購買的人是誰？
+                <textarea
+                  id="q-customer"
+                  rows="3"
+                  required
+                  placeholder="例如：剛成立社團、需要少量團體服的大學生"
+                ></textarea>
+              </label>
+              <label
+                >你預計提供什麼？目前價格是多少？
+                <textarea
+                  id="q-offer"
+                  rows="4"
+                  required
+                  placeholder="若尚未決定，請列出正在考慮的版本"
+                ></textarea>
+              </label>
+              <label
+                >目前有哪些真實證據支持這個想法？
+                <textarea
+                  id="q-evidence"
+                  rows="4"
+                  placeholder="例如：有人詢問、曾經付費、問卷回覆、過去作品或相關經驗"
+                ></textarea>
+              </label>
+            </fieldset>
+
+            <fieldset>
+              <legend><span>04</span>資源與限制</legend>
+              <label
+                >你已經擁有哪些資源？
+                <textarea
+                  id="q-resources"
+                  rows="4"
+                  required
+                  placeholder="專長、作品、人脈、設備、供應商、社群、資金等"
+                ></textarea>
+              </label>
+              <div class="field-grid two-columns">
+                <label
+                  >每週可投入時間
+                  <input
+                    id="q-time"
+                    type="text"
+                    required
+                    placeholder="例如：每週 8 小時"
+                  />
+                </label>
+                <label
+                  >目前可投入預算
+                  <input
+                    id="q-budget"
+                    type="text"
+                    required
+                    placeholder="例如：NT$10,000"
+                  />
+                </label>
+              </div>
+              <label
+                >現在最大的限制或擔心是什麼？
+                <textarea
+                  id="q-limit"
+                  rows="4"
+                  required
+                  placeholder="時間、資金、家人、能力、客源、信心或其他因素"
+                ></textarea>
+              </label>
+            </fieldset>
+
+            <fieldset>
+              <legend><span>05</span>診斷目標</legend>
+              <label
+                >這次最希望解決的一個核心問題
+                <textarea
+                  id="q-core"
+                  rows="4"
+                  required
+                  placeholder="只選一個最重要、最影響你前進的問題"
+                ></textarea>
+              </label>
+              <label
+                >如果診斷有效，你希望接下來 30 天完成什麼？
+                <textarea
+                  id="q-goal"
+                  rows="4"
+                  required
+                  placeholder="請描述一個看得見、可以確認是否完成的成果"
+                ></textarea>
+              </label>
+              <label
+                >還有什麼需要事先知道的背景？
+                <textarea id="q-note" rows="3" placeholder="選填"></textarea>
+              </label>
+            </fieldset>
+
+            <label class="consent-field">
+              <input id="q-consent" type="checkbox" required />
+              <span
+                >我了解創業診斷提供的是方向整理與行動建議，不保證營收、投資或創業成果。</span
+              >
+            </label>
+
+            <button
+              class="button button-primary questionnaire-submit"
+              type="submit"
+            >
+              產生我的會前摘要
+            </button>
+          </form>
+
+          <section
+            id="questionnaire-result"
+            class="questionnaire-result"
+            hidden
+            aria-live="polite"
+          >
+            <div>
+              <p class="section-kicker">Your Brief</p>
+              <h2>會前摘要已完成</h2>
+              <p>請先檢查內容，再複製給顧問或使用列印功能另存成 PDF。</p>
+            </div>
+            <pre id="questionnaire-summary"></pre>
+            <div class="result-actions">
+              <button
+                id="copy-questionnaire"
+                class="button button-primary"
+                type="button"
+              >
+                複製摘要
+              </button>
+              <button
+                id="print-questionnaire"
+                class="button button-outline"
+                type="button"
+              >
+                列印／存成 PDF
+              </button>
+              <a class="button button-dark" href="booking.html">前往預約</a>
+            </div>
+            <p
+              id="questionnaire-status"
+              class="questionnaire-status"
+              role="status"
+            ></p>
+          </section>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer compact-footer">
+      <div class="shell footer-bottom">
+        © 2026 夢想成真創業所｜創業診斷會前問卷
       </div>
-    </section>
-  </main>
+    </footer>
 
-  <footer class="site-footer compact-footer">
-    <div class="shell footer-bottom">© 2026 夢想成真創業所｜創業診斷會前問卷</div>
-  </footer>
-
-  <script src="script.js"></script>
-</body>
+    <script src="script.js"></script>
+  </body>
 </html>

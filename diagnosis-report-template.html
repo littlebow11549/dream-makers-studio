@@ -1,157 +1,275 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="zh-Hant">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="夢想成真創業所｜創業診斷報告與行動建議模板">
-  <title>創業診斷報告模板｜夢想成真創業所</title>
-  <link rel="stylesheet" href="styles.css">
-</head>
-<body class="report-page">
-  <header class="report-toolbar">
-    <div class="shell">
-      <div>
-        <strong>創業診斷報告模板</strong>
-        <span id="report-save-status">內容會自動儲存在這台裝置</span>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="夢想成真創業所｜創業診斷報告與行動建議模板"
+    />
+    <title>創業診斷報告模板｜夢想成真創業所</title>
+    <link rel="icon" href="網站素材/品牌徽章_128.png" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="report-page">
+    <header class="report-toolbar">
+      <div class="shell">
+        <div>
+          <strong>創業診斷報告模板</strong>
+          <span id="report-save-status">內容會自動儲存在這台裝置</span>
+        </div>
+        <div class="report-toolbar-actions">
+          <button id="reset-report" class="button button-outline" type="button">
+            清除重填
+          </button>
+          <button id="copy-report" class="button button-dark" type="button">
+            複製文字版
+          </button>
+          <button id="print-report" class="button button-primary" type="button">
+            列印／存成 PDF
+          </button>
+        </div>
       </div>
-      <div class="report-toolbar-actions">
-        <button id="reset-report" class="button button-outline" type="button">清除重填</button>
-        <button id="copy-report" class="button button-dark" type="button">複製文字版</button>
-        <button id="print-report" class="button button-primary" type="button">列印／存成 PDF</button>
-      </div>
-    </div>
-  </header>
+    </header>
 
-  <main id="diagnosis-report" class="report-document">
-    <section class="report-cover">
-      <div class="report-brand">
-        <span class="brand-mark" aria-hidden="true">DM</span>
-        <div><strong>夢想成真創業所</strong><small>Dream Makers Studio</small></div>
-      </div>
-      <div>
-        <p>90 MIN STARTUP DIAGNOSIS</p>
-        <h1>創業診斷報告<br>與行動建議</h1>
-      </div>
-      <dl class="report-meta">
-        <div><dt>客戶／專案</dt><dd contenteditable="true" data-field="client">請輸入姓名或專案名稱</dd></div>
-        <div><dt>診斷日期</dt><dd contenteditable="true" data-field="date">請輸入日期</dd></div>
-        <div><dt>顧問</dt><dd contenteditable="true" data-field="advisor">請輸入顧問姓名</dd></div>
-      </dl>
-    </section>
+    <main id="diagnosis-report" class="report-document">
+      <section class="report-cover">
+        <div class="report-brand">
+          <span class="brand-mark" aria-hidden="true">DM</span>
+          <div>
+            <strong>夢想成真創業所</strong><small>Dream Makers Studio</small>
+          </div>
+        </div>
+        <div>
+          <p>90 MIN STARTUP DIAGNOSIS</p>
+          <h1>創業診斷報告<br />與行動建議</h1>
+        </div>
+        <dl class="report-meta">
+          <div>
+            <dt>客戶／專案</dt>
+            <dd contenteditable="true" data-field="client">
+              請輸入姓名或專案名稱
+            </dd>
+          </div>
+          <div>
+            <dt>診斷日期</dt>
+            <dd contenteditable="true" data-field="date">請輸入日期</dd>
+          </div>
+          <div>
+            <dt>顧問</dt>
+            <dd contenteditable="true" data-field="advisor">請輸入顧問姓名</dd>
+          </div>
+        </dl>
+      </section>
 
-    <section class="report-section">
-      <div class="report-section-title"><span>01</span><h2>本次診斷摘要</h2></div>
-      <div class="report-highlight" contenteditable="true" data-field="summary">
-        請用三到五句話整理目前狀態、最重要的問題，以及本次建議的核心方向。
-      </div>
-      <div class="report-grid three-columns">
-        <article>
-          <h3>目前階段</h3>
-          <p contenteditable="true" data-field="stage">例如：已有服務雛形，尚未確認主要客群。</p>
-        </article>
-        <article>
-          <h3>核心卡點</h3>
-          <p contenteditable="true" data-field="blocker">例如：服務範圍過廣，顧客難以理解購買理由。</p>
-        </article>
-        <article>
-          <h3>優先目標</h3>
-          <p contenteditable="true" data-field="priority">例如：兩週內完成單一服務方案並訪談五位潛在客戶。</p>
-        </article>
-      </div>
-    </section>
+      <section class="report-section">
+        <div class="report-section-title">
+          <span>01</span>
+          <h2>本次診斷摘要</h2>
+        </div>
+        <div
+          class="report-highlight"
+          contenteditable="true"
+          data-field="summary"
+        >
+          請用三到五句話整理目前狀態、最重要的問題，以及本次建議的核心方向。
+        </div>
+        <div class="report-grid three-columns">
+          <article>
+            <h3>目前階段</h3>
+            <p contenteditable="true" data-field="stage">
+              例如：已有服務雛形，尚未確認主要客群。
+            </p>
+          </article>
+          <article>
+            <h3>核心卡點</h3>
+            <p contenteditable="true" data-field="blocker">
+              例如：服務範圍過廣，顧客難以理解購買理由。
+            </p>
+          </article>
+          <article>
+            <h3>優先目標</h3>
+            <p contenteditable="true" data-field="priority">
+              例如：兩週內完成單一服務方案並訪談五位潛在客戶。
+            </p>
+          </article>
+        </div>
+      </section>
 
-    <section class="report-section">
-      <div class="report-section-title"><span>02</span><h2>現況盤點</h2></div>
-      <div class="report-grid two-columns">
-        <article>
-          <h3>已有優勢與資源</h3>
-          <ul contenteditable="true" data-field="strengths">
-            <li>專業能力或實務經驗</li>
-            <li>可運用的人脈、供應商或合作資源</li>
-            <li>既有作品、客戶或市場證據</li>
-          </ul>
-        </article>
-        <article>
-          <h3>限制與風險</h3>
-          <ul contenteditable="true" data-field="risks">
-            <li>可投入的時間與預算限制</li>
-            <li>尚未驗證的市場假設</li>
-            <li>執行能力或資源缺口</li>
-          </ul>
-        </article>
-      </div>
-    </section>
+      <section class="report-section">
+        <div class="report-section-title">
+          <span>02</span>
+          <h2>現況盤點</h2>
+        </div>
+        <div class="report-grid two-columns">
+          <article>
+            <h3>已有優勢與資源</h3>
+            <ul contenteditable="true" data-field="strengths">
+              <li>專業能力或實務經驗</li>
+              <li>可運用的人脈、供應商或合作資源</li>
+              <li>既有作品、客戶或市場證據</li>
+            </ul>
+          </article>
+          <article>
+            <h3>限制與風險</h3>
+            <ul contenteditable="true" data-field="risks">
+              <li>可投入的時間與預算限制</li>
+              <li>尚未驗證的市場假設</li>
+              <li>執行能力或資源缺口</li>
+            </ul>
+          </article>
+        </div>
+      </section>
 
-    <section class="report-section">
-      <div class="report-section-title"><span>03</span><h2>客群與價值定位</h2></div>
-      <div class="positioning-statement">
-        <span>一句話定位</span>
-        <p contenteditable="true" data-field="positioning">我協助＿＿＿＿，解決＿＿＿＿，讓他們能夠＿＿＿＿。</p>
-      </div>
-      <div class="report-grid three-columns">
-        <article><h3>優先客群</h3><p contenteditable="true" data-field="customer">描述第一階段最值得服務的單一客群。</p></article>
-        <article><h3>付費問題</h3><p contenteditable="true" data-field="problem">描述客戶願意付費解決的具體問題。</p></article>
-        <article><h3>預期成果</h3><p contenteditable="true" data-field="outcome">描述完成服務後可看見或感受到的改變。</p></article>
-      </div>
-    </section>
+      <section class="report-section">
+        <div class="report-section-title">
+          <span>03</span>
+          <h2>客群與價值定位</h2>
+        </div>
+        <div class="positioning-statement">
+          <span>一句話定位</span>
+          <p contenteditable="true" data-field="positioning">
+            我協助＿＿＿＿，解決＿＿＿＿，讓他們能夠＿＿＿＿。
+          </p>
+        </div>
+        <div class="report-grid three-columns">
+          <article>
+            <h3>優先客群</h3>
+            <p contenteditable="true" data-field="customer">
+              描述第一階段最值得服務的單一客群。
+            </p>
+          </article>
+          <article>
+            <h3>付費問題</h3>
+            <p contenteditable="true" data-field="problem">
+              描述客戶願意付費解決的具體問題。
+            </p>
+          </article>
+          <article>
+            <h3>預期成果</h3>
+            <p contenteditable="true" data-field="outcome">
+              描述完成服務後可看見或感受到的改變。
+            </p>
+          </article>
+        </div>
+      </section>
 
-    <section class="report-section">
-      <div class="report-section-title"><span>04</span><h2>三條發展路線</h2></div>
-      <div class="route-table">
-        <article>
-          <span>路線 A｜優先建議</span>
-          <h3 contenteditable="true" data-field="route-a-title">低成本快速驗證</h3>
-          <p contenteditable="true" data-field="route-a">說明做法、投入成本、預期速度與適合原因。</p>
-        </article>
-        <article>
-          <span>路線 B｜次要選項</span>
-          <h3 contenteditable="true" data-field="route-b-title">建立完整服務方案</h3>
-          <p contenteditable="true" data-field="route-b">說明做法、投入成本、預期速度與注意事項。</p>
-        </article>
-        <article>
-          <span>路線 C｜暫緩觀察</span>
-          <h3 contenteditable="true" data-field="route-c-title">高投入品牌擴張</h3>
-          <p contenteditable="true" data-field="route-c">說明目前不優先的原因，以及何時適合重新評估。</p>
-        </article>
-      </div>
-    </section>
+      <section class="report-section">
+        <div class="report-section-title">
+          <span>04</span>
+          <h2>三條發展路線</h2>
+        </div>
+        <div class="route-table">
+          <article>
+            <span>路線 A｜優先建議</span>
+            <h3 contenteditable="true" data-field="route-a-title">
+              低成本快速驗證
+            </h3>
+            <p contenteditable="true" data-field="route-a">
+              說明做法、投入成本、預期速度與適合原因。
+            </p>
+          </article>
+          <article>
+            <span>路線 B｜次要選項</span>
+            <h3 contenteditable="true" data-field="route-b-title">
+              建立完整服務方案
+            </h3>
+            <p contenteditable="true" data-field="route-b">
+              說明做法、投入成本、預期速度與注意事項。
+            </p>
+          </article>
+          <article>
+            <span>路線 C｜暫緩觀察</span>
+            <h3 contenteditable="true" data-field="route-c-title">
+              高投入品牌擴張
+            </h3>
+            <p contenteditable="true" data-field="route-c">
+              說明目前不優先的原因，以及何時適合重新評估。
+            </p>
+          </article>
+        </div>
+      </section>
 
-    <section class="report-section">
-      <div class="report-section-title"><span>05</span><h2>未來 14 天行動清單</h2></div>
-      <div class="action-table">
-        <div class="action-head"><span>任務</span><span>完成標準</span><span>期限</span></div>
-        <div><p contenteditable="true" data-field="task-1">任務一</p><p contenteditable="true" data-field="done-1">具體可確認的完成結果</p><p contenteditable="true" data-field="due-1">日期</p></div>
-        <div><p contenteditable="true" data-field="task-2">任務二</p><p contenteditable="true" data-field="done-2">具體可確認的完成結果</p><p contenteditable="true" data-field="due-2">日期</p></div>
-        <div><p contenteditable="true" data-field="task-3">任務三</p><p contenteditable="true" data-field="done-3">具體可確認的完成結果</p><p contenteditable="true" data-field="due-3">日期</p></div>
-        <div><p contenteditable="true" data-field="task-4">任務四</p><p contenteditable="true" data-field="done-4">具體可確認的完成結果</p><p contenteditable="true" data-field="due-4">日期</p></div>
-        <div><p contenteditable="true" data-field="task-5">任務五</p><p contenteditable="true" data-field="done-5">具體可確認的完成結果</p><p contenteditable="true" data-field="due-5">日期</p></div>
-      </div>
-    </section>
+      <section class="report-section">
+        <div class="report-section-title">
+          <span>05</span>
+          <h2>未來 14 天行動清單</h2>
+        </div>
+        <div class="action-table">
+          <div class="action-head">
+            <span>任務</span><span>完成標準</span><span>期限</span>
+          </div>
+          <div>
+            <p contenteditable="true" data-field="task-1">任務一</p>
+            <p contenteditable="true" data-field="done-1">
+              具體可確認的完成結果
+            </p>
+            <p contenteditable="true" data-field="due-1">日期</p>
+          </div>
+          <div>
+            <p contenteditable="true" data-field="task-2">任務二</p>
+            <p contenteditable="true" data-field="done-2">
+              具體可確認的完成結果
+            </p>
+            <p contenteditable="true" data-field="due-2">日期</p>
+          </div>
+          <div>
+            <p contenteditable="true" data-field="task-3">任務三</p>
+            <p contenteditable="true" data-field="done-3">
+              具體可確認的完成結果
+            </p>
+            <p contenteditable="true" data-field="due-3">日期</p>
+          </div>
+          <div>
+            <p contenteditable="true" data-field="task-4">任務四</p>
+            <p contenteditable="true" data-field="done-4">
+              具體可確認的完成結果
+            </p>
+            <p contenteditable="true" data-field="due-4">日期</p>
+          </div>
+          <div>
+            <p contenteditable="true" data-field="task-5">任務五</p>
+            <p contenteditable="true" data-field="done-5">
+              具體可確認的完成結果
+            </p>
+            <p contenteditable="true" data-field="due-5">日期</p>
+          </div>
+        </div>
+      </section>
 
-    <section class="report-section">
-      <div class="report-section-title"><span>06</span><h2>建議與服務邊界</h2></div>
-      <div class="report-grid two-columns">
-        <article>
-          <h3>建議繼續投入</h3>
-          <p contenteditable="true" data-field="continue">列出值得本人持續執行、學習或測試的項目。</p>
-        </article>
-        <article>
-          <h3>建議合作／暫緩</h3>
-          <p contenteditable="true" data-field="pause">列出適合委外、尋求專業協助或暫時不做的項目。</p>
-        </article>
-      </div>
-      <div class="report-note">
-        本報告為創業方向整理與行動建議，不構成法律、會計、投資或營收保證。市場結果仍需透過實際執行與顧客回饋驗證。
-      </div>
-    </section>
+      <section class="report-section">
+        <div class="report-section-title">
+          <span>06</span>
+          <h2>建議與服務邊界</h2>
+        </div>
+        <div class="report-grid two-columns">
+          <article>
+            <h3>建議繼續投入</h3>
+            <p contenteditable="true" data-field="continue">
+              列出值得本人持續執行、學習或測試的項目。
+            </p>
+          </article>
+          <article>
+            <h3>建議合作／暫緩</h3>
+            <p contenteditable="true" data-field="pause">
+              列出適合委外、尋求專業協助或暫時不做的項目。
+            </p>
+          </article>
+        </div>
+        <div class="report-note">
+          本報告為創業方向整理與行動建議，不構成法律、會計、投資或營收保證。市場結果仍需透過實際執行與顧客回饋驗證。
+        </div>
+      </section>
 
-    <section class="report-closing">
-      <p>下一次追蹤重點</p>
-      <h2 contenteditable="true" data-field="follow-up">請填寫七天後需要確認的進度或問題。</h2>
-      <span>夢想成真創業所｜陪你把想法，做成一門真正的生意。</span>
-    </section>
-  </main>
+      <section class="report-closing">
+        <p>下一次追蹤重點</p>
+        <h2 contenteditable="true" data-field="follow-up">
+          請填寫七天後需要確認的進度或問題。
+        </h2>
+        <span>夢想成真創業所｜陪你把想法，做成一門真正的生意。</span>
+      </section>
+    </main>
 
-  <script src="script.js"></script>
-</body>
+    <script src="script.js"></script>
+  </body>
 </html>
