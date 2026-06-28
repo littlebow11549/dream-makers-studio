@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="免費創業資源盤點表，整理能力、作品、人脈、設備、時間與資金。">
+  <title>創業資源盤點表｜夢想成真創業所</title>
+  <link rel="stylesheet" href="styles.css?v=20260624-logo2">
+</head>
+<body id="top">
+  <div class="topbar"><div class="shell topbar-inner"><span>免費創業資源盤點表｜約 10 分鐘</span><a href="index.html">返回品牌首頁</a></div></div>
+  <header class="site-header">
+    <div class="shell nav-wrap">
+      <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">DM</span><span><strong>夢想成真創業所</strong><small>Dream Makers Studio</small></span></a>
+      <a class="button button-primary header-action" href="#inventory">開始盤點</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="inventory-hero">
+      <div class="shell inventory-hero-grid">
+        <div>
+          <p class="eyebrow">STARTUP RESOURCE INVENTORY</p>
+          <h1>創業不是從零開始，<br>而是重新組合你已經擁有的東西。</h1>
+          <p>整理能力、作品、人脈、工具、供應商、時間與資金，找出能直接使用的資源，以及不必勉強自己完成的工作。</p>
+          <a class="button button-primary" href="#inventory">開始盤點資源</a>
+        </div>
+        <aside class="inventory-info">
+          <strong>完成後會得到</strong>
+          <ul><li>七類創業資源清單</li><li>目前最強的資源面向</li><li>可立即使用的優勢</li><li>需要補強或委外的工作</li><li>未來七天整合任務</li></ul>
+        </aside>
+      </div>
+    </section>
+
+    <section id="inventory" class="section inventory-section">
+      <div class="shell inventory-layout">
+        <div class="inventory-guide">
+          <p class="section-kicker">Resource Map</p>
+          <h2>每項資源請選擇目前狀態。</h2>
+          <div class="inventory-legend">
+            <span><i class="ready-dot"></i><strong>可立即使用</strong>已具備並能直接投入</span>
+            <span><i class="build-dot"></i><strong>需要補強</strong>已有基礎但還不穩定</span>
+            <span><i class="outsource-dot"></i><strong>適合委外</strong>現階段不值得自己學</span>
+          </div>
+        </div>
+
+        <form id="resource-inventory-form" class="inventory-form">
+          <section class="inventory-category" data-resource-category="skills">
+            <div><span>01</span><h3>專業能力</h3></div><p>能直接為別人創造價值的知識、技術與經驗。</p>
+            <textarea id="resource-skills-note" rows="3" required placeholder="例如：平面設計、教學、餐飲製作、活動企劃"></textarea>
+            <div class="resource-status" data-resource="專業能力"></div>
+          </section>
+          <section class="inventory-category" data-resource-category="proof">
+            <div><span>02</span><h3>作品與成果證明</h3></div><p>讓顧客相信你的作品、案例、證照、經歷或推薦。</p>
+            <textarea id="resource-proof-note" rows="3" required placeholder="例如：作品集、合作案例、客戶回饋、證照"></textarea>
+            <div class="resource-status" data-resource="作品與成果證明"></div>
+          </section>
+          <section class="inventory-category" data-resource-category="network">
+            <div><span>03</span><h3>人脈與潛在客群</h3></div><p>可能成為顧客、介紹人、合作夥伴或測試對象的人。</p>
+            <textarea id="resource-network-note" rows="3" required placeholder="例如：社群成員、過去同事、同業、地方組織"></textarea>
+            <div class="resource-status" data-resource="人脈與潛在客群"></div>
+          </section>
+          <section class="inventory-category" data-resource-category="tools">
+            <div><span>04</span><h3>設備、工具與空間</h3></div><p>電腦、軟體、器材、交通、工作空間與生產設備。</p>
+            <textarea id="resource-tools-note" rows="3" required placeholder="例如：攝影設備、設計軟體、工作室、製作工具"></textarea>
+            <div class="resource-status" data-resource="設備、工具與空間"></div>
+          </section>
+          <section class="inventory-category" data-resource-category="partners">
+            <div><span>05</span><h3>供應商與合作資源</h3></div><p>能協助製造、印刷、攝影、物流、會計或其他工作的夥伴。</p>
+            <textarea id="resource-partners-note" rows="3" required placeholder="例如：服裝供應商、印刷廠、攝影師、記帳士"></textarea>
+            <div class="resource-status" data-resource="供應商與合作資源"></div>
+          </section>
+          <section class="inventory-category" data-resource-category="time">
+            <div><span>06</span><h3>可投入時間與精力</h3></div><p>每週能穩定投入的時段，以及目前能承受的工作量。</p>
+            <textarea id="resource-time-note" rows="3" required placeholder="例如：每週二、四晚上各 3 小時，週末 4 小時"></textarea>
+            <div class="resource-status" data-resource="可投入時間與精力"></div>
+          </section>
+          <section class="inventory-category" data-resource-category="money">
+            <div><span>07</span><h3>資金與收入安全</h3></div><p>可投入預算、最低收入需求與能承擔的風險。</p>
+            <textarea id="resource-money-note" rows="3" required placeholder="例如：啟動預算 2 萬元，可維持三個月兼職測試"></textarea>
+            <div class="resource-status" data-resource="資金與收入安全"></div>
+          </section>
+
+          <section class="inventory-decisions">
+            <h3>最後再做三個決定</h3>
+            <label>最想優先運用的資源<textarea id="resource-priority" rows="3" required placeholder="哪項優勢最可能幫你快速開始？"></textarea></label>
+            <label>最不應該自己硬做的工作<textarea id="resource-delegate" rows="3" required placeholder="哪些工作適合委外、合作或暫緩？"></textarea></label>
+            <label>未來七天的資源整合行動<textarea id="resource-next-action" rows="3" required placeholder="例如：聯絡兩位供應商、整理五件作品"></textarea></label>
+          </section>
+
+          <button class="button button-primary inventory-submit" type="submit">產生我的創業資源地圖</button>
+          <p id="inventory-form-status" class="readiness-form-status" role="alert"></p>
+        </form>
+
+        <section id="inventory-result" class="inventory-result" hidden aria-live="polite">
+          <div class="inventory-result-heading">
+            <div><p class="section-kicker">Your Resource Map</p><h2>創業資源盤點結果</h2></div>
+            <div class="inventory-score"><strong id="inventory-ready-count">0</strong><span>項可立即使用</span></div>
+          </div>
+          <div class="inventory-summary-grid">
+            <article class="inventory-ready"><span>可立即使用</span><ul id="inventory-ready-list"></ul></article>
+            <article class="inventory-build"><span>需要補強</span><ul id="inventory-build-list"></ul></article>
+            <article class="inventory-outsource"><span>適合委外</span><ul id="inventory-outsource-list"></ul></article>
+          </div>
+          <div class="inventory-focus-grid">
+            <article><span>目前最強資源</span><h3 id="inventory-strongest"></h3><p id="inventory-strongest-note"></p></article>
+            <article><span>未來七天行動</span><h3>先整合，不急著增加</h3><p id="inventory-action-copy"></p></article>
+          </div>
+          <div class="readiness-next-step">
+            <div><span>建議下一步</span><h3 id="inventory-recommendation"></h3><p id="inventory-recommendation-copy"></p></div>
+            <a id="inventory-cta" class="button button-primary" href="readiness-check.html">查看建議資源</a>
+          </div>
+          <pre id="inventory-summary-text"></pre>
+          <div class="result-actions"><button id="copy-inventory" class="button button-primary" type="button">複製盤點結果</button><button id="print-inventory" class="button button-outline" type="button">列印／存成 PDF</button><button id="restart-inventory" class="button button-dark" type="button">重新盤點</button></div>
+          <p><a class="button button-outline" href="product-planner.html">繼續規劃第一個商品</a></p>
+          <p id="inventory-copy-status" class="questionnaire-status" role="status"></p>
+        </section>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer compact-footer"><div class="shell footer-bottom">© 2026 夢想成真創業所｜創業資源盤點表</div></footer>
+  <script src="script.js"></script>
+</body>
+</html>

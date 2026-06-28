@@ -1,5 +1,5 @@
 [build]
-  publish = "."
+  publish = "網站"
 
 [[headers]]
   for = "/*"
@@ -7,4 +7,3 @@
     X-Content-Type-Options = "nosniff"
     X-Frame-Options = "SAMEORIGIN"
     Referrer-Policy = "strict-origin-when-cross-origin"
-

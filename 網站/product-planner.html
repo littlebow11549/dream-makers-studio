@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="免費第一個商品規劃表，整理客群、問題、成果、交付內容、成本、價格與市場測試。">
+  <title>第一個商品規劃表｜夢想成真創業所</title>
+  <link rel="stylesheet" href="styles.css?v=20260624-logo2">
+</head>
+<body id="top">
+  <div class="topbar"><div class="shell topbar-inner"><span>免費第一個商品規劃表｜把能力整理成可購買方案</span><a href="index.html">返回品牌首頁</a></div></div>
+  <header class="site-header">
+    <div class="shell nav-wrap">
+      <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">DM</span><span><strong>夢想成真創業所</strong><small>Dream Makers Studio</small></span></a>
+      <a class="button button-primary header-action" href="#planner">開始規劃</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="product-hero">
+      <div class="shell product-hero-grid">
+        <div>
+          <p class="eyebrow">FIRST OFFER PLANNER</p>
+          <h1>第一個商品不用完整，<br>但必須讓顧客知道<br>為什麼值得購買。</h1>
+          <p>從單一客群與問題開始，完成第一版服務內容、交付成果、測試價格與推出方式。</p>
+          <a class="button button-primary" href="#planner">建立第一個商品</a>
+        </div>
+        <aside class="product-info">
+          <strong>完成後會產生</strong>
+          <ul>
+            <li>一句話商品定位</li>
+            <li>適合與不適合對象</li>
+            <li>服務流程與交付成果</li>
+            <li>成本及建議售價試算</li>
+            <li>第一波市場測試計畫</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <section id="planner" class="section product-section">
+      <div class="shell product-layout">
+        <div class="product-guide">
+          <p class="section-kicker">Minimum Viable Offer</p>
+          <h2>先設計一個容易說明、容易交付、容易測試的版本。</h2>
+          <p>這不是最後版本。目標是用最低合理成本取得真實顧客回饋。</p>
+        </div>
+
+        <form id="product-planner-form" class="product-form">
+          <fieldset>
+            <legend><span>01</span>商品基本定位</legend>
+            <label>商品或服務暫定名稱
+              <input id="product-name" type="text" required placeholder="例如：90 分鐘甜點品牌定位診斷">
+            </label>
+            <label>第一階段唯一的主要客群
+              <textarea id="product-customer" rows="3" required placeholder="描述一群你能實際找到、接觸與服務的人"></textarea>
+            </label>
+            <label>顧客最願意付費解決的問題
+              <textarea id="product-problem" rows="3" required placeholder="問題要具體，而且正在影響顧客的時間、收入或生活"></textarea>
+            </label>
+            <label>完成後顧客會得到的具體成果
+              <textarea id="product-outcome" rows="3" required placeholder="描述看得見、能確認是否完成的改變"></textarea>
+            </label>
+          </fieldset>
+
+          <fieldset>
+            <legend><span>02</span>內容與交付方式</legend>
+            <label>服務包含哪些內容？
+              <textarea id="product-includes" rows="5" required placeholder="每行列出一項，例如：會前問卷、一次會議、行動報告"></textarea>
+            </label>
+            <label>如何進行及需要多久？
+              <textarea id="product-process" rows="4" required placeholder="例如：線上進行，共 7 天，包含一次 90 分鐘會議"></textarea>
+            </label>
+            <label>顧客最後會收到什麼？
+              <textarea id="product-deliverables" rows="4" required placeholder="文件、設計檔、成品、會議、追蹤或其他交付物"></textarea>
+            </label>
+          </fieldset>
+
+          <fieldset>
+            <legend><span>03</span>服務界線</legend>
+            <div class="field-grid two-columns">
+              <label>包含修改或回覆次數
+                <input id="product-revisions" type="text" required placeholder="例如：兩輪修改、七天一次追蹤">
+              </label>
+              <label>預計完成時間
+                <input id="product-duration" type="text" required placeholder="例如：14 個工作天">
+              </label>
+            </div>
+            <label>明確不包含哪些項目？
+              <textarea id="product-excludes" rows="4" required placeholder="避免顧客誤解，列出不包含與需要另外報價的工作"></textarea>
+            </label>
+            <label>哪些人目前不適合購買？
+              <textarea id="product-not-for" rows="3" required placeholder="例如：期待保證營收、無法投入執行時間的人"></textarea>
+            </label>
+          </fieldset>
+
+          <fieldset class="product-pricing-fieldset">
+            <legend><span>04</span>成本與價格試算</legend>
+            <div class="field-grid two-columns">
+              <label>預估總工時
+                <input id="product-hours" type="number" required min="0" step="0.5" placeholder="例如：8">
+              </label>
+              <label>你的最低時薪成本
+                <input id="product-hourly-cost" type="number" required min="0" step="100" placeholder="例如：800">
+              </label>
+              <label>直接支出成本
+                <input id="product-direct-cost" type="number" required min="0" step="100" value="0">
+              </label>
+              <label>希望保留毛利率
+                <div class="input-suffix"><input id="product-margin" type="number" required min="0" max="80" value="30"><span>%</span></div>
+              </label>
+            </div>
+            <div class="price-preview">
+              <div><span>估算總成本</span><strong id="product-cost-preview">NT$ 0</strong></div>
+              <div><span>建議最低售價</span><strong id="product-price-preview">NT$ 0</strong></div>
+            </div>
+            <label>你決定採用的市場測試價
+              <input id="product-test-price" type="number" required min="0" step="100" placeholder="可參考上方試算後自行決定">
+            </label>
+            <p class="pricing-disclaimer">試算僅協助建立價格底線，尚未包含稅務、市場定位、授權與特殊風險成本。</p>
+          </fieldset>
+
+          <fieldset>
+            <legend><span>05</span>第一波市場測試</legend>
+            <label>你會先邀請哪些人了解或購買？
+              <textarea id="product-test-audience" rows="3" required placeholder="列出至少五位潛在顧客或一個明確招募管道"></textarea>
+            </label>
+            <div class="field-grid two-columns">
+              <label>測試名額
+                <input id="product-test-slots" type="number" required min="1" value="3">
+              </label>
+              <label>測試期限
+                <input id="product-test-deadline" type="date" required>
+              </label>
+            </div>
+            <label>你要觀察哪些市場訊號？
+              <textarea id="product-signals" rows="4" required placeholder="例如：詢問數、願意預約、價格疑慮、成交或拒絕原因"></textarea>
+            </label>
+          </fieldset>
+
+          <button class="button button-primary product-submit" type="submit">產生第一版商品方案</button>
+        </form>
+
+        <section id="product-result" class="product-result" hidden aria-live="polite">
+          <div class="product-result-heading">
+            <div><p class="section-kicker">Your First Offer</p><h2 id="product-result-name">第一版商品方案</h2></div>
+            <div class="product-result-price"><span>市場測試價</span><strong id="product-result-price"></strong></div>
+          </div>
+          <div class="positioning-statement">
+            <span>一句話商品定位</span>
+            <p id="product-positioning"></p>
+          </div>
+          <div class="product-result-grid">
+            <article><span>主要客群</span><p id="product-result-customer"></p></article>
+            <article><span>解決問題</span><p id="product-result-problem"></p></article>
+            <article><span>完成成果</span><p id="product-result-outcome"></p></article>
+          </div>
+          <pre id="product-summary-text"></pre>
+          <div class="readiness-next-step">
+            <div><span>下一步</span><h3>不要繼續修改，先找真實顧客測試。</h3><p>依照你設定的名額與期限發出第一波邀請，記錄每次詢問與拒絕原因。</p></div>
+            <a class="button button-primary" href="booking.html">需要陪跑協助</a>
+          </div>
+          <div class="result-actions"><button id="copy-product" class="button button-primary" type="button">複製商品方案</button><button id="print-product" class="button button-outline" type="button">列印／存成 PDF</button><button id="restart-product" class="button button-dark" type="button">重新規劃</button></div>
+          <p id="product-copy-status" class="questionnaire-status" role="status"></p>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer compact-footer"><div class="shell footer-bottom">© 2026 夢想成真創業所｜第一個商品規劃表</div></footer>
+  <script src="script.js"></script>
+</body>
+</html>

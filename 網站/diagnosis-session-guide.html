@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="90 分鐘創業診斷顧問執行手冊、提問腳本與會議紀錄。">
+  <title>90 分鐘診斷執行手冊｜夢想成真創業所</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="session-page">
+  <header class="session-toolbar">
+    <div class="shell">
+      <div><strong>90 分鐘創業診斷｜顧問執行手冊</strong><span id="session-save-status">紀錄會自動儲存在本機</span></div>
+      <div class="session-timer" aria-label="會議計時器"><strong id="session-timer">90:00</strong><button id="session-start" type="button">開始</button><button id="session-pause" type="button">暫停</button><button id="session-reset" type="button">重設</button></div>
+      <div class="session-toolbar-actions"><button id="copy-session" class="button button-dark" type="button">複製紀錄</button><button id="print-session" class="button button-primary" type="button">列印／PDF</button></div>
+    </div>
+  </header>
+
+  <main id="diagnosis-session" class="session-document">
+    <section class="session-cover">
+      <div class="report-brand"><span class="brand-mark" aria-hidden="true">DM</span><div><strong>夢想成真創業所</strong><small>Dream Makers Studio</small></div></div>
+      <div><p>FACILITATOR GUIDE</p><h1>90 分鐘創業診斷<br>訪談與分析流程</h1><p>目標：在一次會議內找出核心卡點、比較三條路線，並確認未來 14 天最重要的行動。</p></div>
+      <dl class="session-meta">
+        <div><dt>客戶／專案</dt><dd contenteditable="true" data-session-field="client">請輸入姓名或專案名稱</dd></div>
+        <div><dt>會議日期</dt><dd contenteditable="true" data-session-field="date">請輸入日期</dd></div>
+        <div><dt>本次核心問題</dt><dd contenteditable="true" data-session-field="focus">請從會前問卷選出一個核心問題</dd></div>
+      </dl>
+    </section>
+
+    <section class="session-precheck">
+      <div class="session-section-title"><span>BEFORE</span><h2>會前 10 分鐘準備</h2></div>
+      <div class="session-check-grid">
+        <label><input type="checkbox">已閱讀會前問卷</label>
+        <label><input type="checkbox">標記矛盾或資訊缺口</label>
+        <label><input type="checkbox">選定本次唯一核心問題</label>
+        <label><input type="checkbox">準備視訊、錄音或筆記工具</label>
+        <label><input type="checkbox">確認服務界線與結束時間</label>
+        <label><input type="checkbox">開啟診斷報告模板</label>
+      </div>
+      <div class="session-note" contenteditable="true" data-session-field="precheck">會前觀察：哪些內容最需要追問？有哪些假設尚未被證明？</div>
+    </section>
+
+    <section class="session-stage">
+      <div class="session-stage-head"><time>00–10</time><div><span>STAGE 01</span><h2>開場、聚焦與合作契約</h2><p>先確認今天要解決什麼，以及哪些事情不會在這次完成。</p></div></div>
+      <div class="session-columns">
+        <article><h3>建議說法</h3><blockquote>「今天的目標不是把整個事業規劃完，而是找出最影響你前進的一個問題，確認可行路線，並排出接下來兩週的行動。」</blockquote></article>
+        <article><h3>必要提問</h3><ul><li>如果 90 分鐘只能解決一件事，你最希望是哪一件？</li><li>今天談完，你需要帶走什麼才算值得？</li><li>有哪些議題很重要，但可以留到下一次？</li></ul></article>
+      </div>
+      <div class="session-note" contenteditable="true" data-session-field="stage-1">紀錄：本次核心問題、期待成果、暫不處理事項。</div>
+    </section>
+
+    <section class="session-stage">
+      <div class="session-stage-head"><time>10–25</time><div><span>STAGE 02</span><h2>現況、資源與限制盤點</h2><p>辨認客戶現在的位置，避免提出超出時間、預算或能力的建議。</p></div></div>
+      <div class="session-columns">
+        <article><h3>必要提問</h3><ul><li>目前已經做了哪些事情？得到什麼回應？</li><li>你最有把握的能力與資源是什麼？</li><li>每週能固定投入多少時間？可承擔多少預算？</li><li>現在最大的限制是外部條件，還是尚未做出決定？</li></ul></article>
+        <article><h3>分析提醒</h3><ul><li>區分「沒有資源」與「沒有整理資源」。</li><li>區分真正限制與用來延後行動的理由。</li><li>找出已有作品、詢問、成交或合作等市場證據。</li></ul></article>
+      </div>
+      <div class="session-note" contenteditable="true" data-session-field="stage-2">紀錄：已有優勢、可用資源、真實限制、現有市場證據。</div>
+    </section>
+
+    <section class="session-stage">
+      <div class="session-stage-head"><time>25–45</time><div><span>STAGE 03</span><h2>客群與付費問題診斷</h2><p>把「我想做什麼」轉換成「誰正在為什麼問題尋找解決方案」。</p></div></div>
+      <div class="session-columns">
+        <article><h3>必要提問</h3><ul><li>你最想服務的是誰？為什麼是這群人？</li><li>他們在什麼情境下會意識到問題？</li><li>這個問題造成哪些時間、收入或情緒成本？</li><li>他們現在如何處理？為什麼仍不滿意？</li><li>你有哪些證據，而不只是猜測？</li></ul></article>
+        <article><h3>診斷標準</h3><ul><li>客群是否具體到能列出五個真實對象？</li><li>問題是否急迫、具體且願意付費？</li><li>是否把個人興趣誤當成市場需求？</li><li>下一步能否透過訪談或小額測試驗證？</li></ul></article>
+      </div>
+      <div class="session-note" contenteditable="true" data-session-field="stage-3">紀錄：優先客群、付費問題、使用情境、現有替代方案、待驗證假設。</div>
+    </section>
+
+    <section class="session-stage">
+      <div class="session-stage-head"><time>45–60</time><div><span>STAGE 04</span><h2>商品、價格與交付能力</h2><p>確認商品是否容易理解、可以交付，且價格沒有低於成本底線。</p></div></div>
+      <div class="session-columns">
+        <article><h3>必要提問</h3><ul><li>顧客付費後會得到什麼具體成果？</li><li>服務包含與不包含哪些內容？</li><li>你需要多少工時、工具與合作資源？</li><li>目前價格如何決定？是否涵蓋成本與修改風險？</li><li>能否先做更小、更容易測試的版本？</li></ul></article>
+        <article><h3>風險訊號</h3><ul><li>交付成果模糊，只描述過程。</li><li>服務內容過多，沒有明確界線。</li><li>價格來自模仿競爭者，未計算工時。</li><li>尚未成交就先投入完整品牌或設備。</li></ul></article>
+      </div>
+      <div class="session-note" contenteditable="true" data-session-field="stage-4">紀錄：商品成果、內容範圍、工時成本、測試價格、需要合作或委外項目。</div>
+    </section>
+
+    <section class="session-stage session-analysis">
+      <div class="session-stage-head"><time>60–75</time><div><span>STAGE 05</span><h2>比較三條發展路線</h2><p>不要只給一個答案。比較速度、成本、風險與可驗證程度，再做選擇。</p></div></div>
+      <div class="session-route-grid">
+        <article><span>路線 A｜低成本驗證</span><h3 contenteditable="true" data-session-field="route-a-title">先訪談與招募測試</h3><p contenteditable="true" data-session-field="route-a-note">投入、速度、風險、驗證方式與適用原因。</p></article>
+        <article><span>路線 B｜建立第一版</span><h3 contenteditable="true" data-session-field="route-b-title">完成商品與銷售入口</h3><p contenteditable="true" data-session-field="route-b-note">投入、速度、風險、驗證方式與適用原因。</p></article>
+        <article><span>路線 C｜較高投入</span><h3 contenteditable="true" data-session-field="route-c-title">完整品牌與擴張</h3><p contenteditable="true" data-session-field="route-c-note">目前不優先的理由，以及何時重新評估。</p></article>
+      </div>
+      <div class="session-decision"><strong>優先建議</strong><p contenteditable="true" data-session-field="route-decision">選擇哪條路線？為什麼？需要先滿足哪些條件？</p></div>
+    </section>
+
+    <section class="session-stage">
+      <div class="session-stage-head"><time>75–87</time><div><span>STAGE 06</span><h2>未來 14 天行動清單</h2><p>任務必須能確認是否完成，而不是「研究」「想想」或「繼續準備」。</p></div></div>
+      <div class="session-action-table">
+        <div class="session-action-head"><span>優先任務</span><span>完成標準</span><span>期限</span></div>
+        <div><p contenteditable="true" data-session-field="task-1">任務一</p><p contenteditable="true" data-session-field="done-1">可觀察的完成結果</p><p contenteditable="true" data-session-field="due-1">日期</p></div>
+        <div><p contenteditable="true" data-session-field="task-2">任務二</p><p contenteditable="true" data-session-field="done-2">可觀察的完成結果</p><p contenteditable="true" data-session-field="due-2">日期</p></div>
+        <div><p contenteditable="true" data-session-field="task-3">任務三</p><p contenteditable="true" data-session-field="done-3">可觀察的完成結果</p><p contenteditable="true" data-session-field="due-3">日期</p></div>
+        <div><p contenteditable="true" data-session-field="task-4">選填任務</p><p contenteditable="true" data-session-field="done-4">可觀察的完成結果</p><p contenteditable="true" data-session-field="due-4">日期</p></div>
+      </div>
+      <div class="session-note" contenteditable="true" data-session-field="blocker-plan">如果進度卡住：最可能的原因是什麼？要縮小任務、尋求誰協助，或停止哪件事？</div>
+    </section>
+
+    <section class="session-stage">
+      <div class="session-stage-head"><time>87–90</time><div><span>STAGE 07</span><h2>確認理解、邊界與收尾</h2><p>用客戶自己的話重述決定，避免會後雙方理解不同。</p></div></div>
+      <div class="session-columns">
+        <article><h3>收尾提問</h3><ul><li>請你用自己的話說明，接下來最重要的三件事。</li><li>哪一項任務最可能卡住？你準備怎麼處理？</li><li>今天有哪些問題仍未解決，但暫時不影響行動？</li></ul></article>
+        <article><h3>顧問需說明</h3><ul><li>報告交付時間與七天追蹤方式。</li><li>診斷不保證營收、成交或創業成功。</li><li>只有在確實需要時，才說明後續陪跑或製作服務。</li></ul></article>
+      </div>
+      <div class="session-note" contenteditable="true" data-session-field="closing">紀錄：客戶重述的三項行動、主要風險、追蹤日期與是否需要後續服務。</div>
+    </section>
+
+    <section class="session-after">
+      <div class="session-section-title"><span>AFTER</span><h2>會後 30 分鐘交付流程</h2></div>
+      <div class="session-after-grid">
+        <article><strong>會後 10 分鐘</strong><p>整理原始筆記，標記事實、推論與尚未驗證假設。</p></article>
+        <article><strong>24 小時內</strong><p>完成診斷報告、三條路線與 14 天行動清單。</p></article>
+        <article><strong>交付時</strong><p>再次確認服務界線，不在報告中承諾無法控制的結果。</p></article>
+        <article><strong>七天後</strong><p>追蹤一次進度，聚焦任務是否完成及遇到的真實阻礙。</p></article>
+      </div>
+      <div class="session-delivery-links"><a class="button button-primary" href="diagnosis-report-template.html">開啟診斷報告模板</a><a class="button button-outline" href="startup-questionnaire.html">查看會前問卷</a></div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

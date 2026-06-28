@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="品牌設計、網站、簡報、社群與宣傳素材需求詢價表。">
+  <title>品牌與多媒體設計詢價｜夢想成真創業所</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body id="top">
+  <div class="topbar"><div class="shell topbar-inner"><span>品牌與多媒體設計需求詢價</span><a href="index.html">返回品牌首頁</a></div></div>
+  <header class="site-header"><div class="shell nav-wrap"><a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">DM</span><span><strong>夢想成真創業所</strong><small>Dream Makers Studio</small></span></a><a class="button button-primary header-action" href="#quote-form">整理需求</a></div></header>
+
+  <main>
+    <section class="quote-hero">
+      <div class="shell quote-hero-grid">
+        <div><p class="eyebrow">CREATIVE QUOTE</p><h1>先把需求整理清楚，<br>報價才不會一直改來改去。</h1><p>適用於品牌識別、社群素材、一頁式網站、簡報、活動頁與宣傳素材。</p><a class="button button-primary" href="#quote-form">開始整理詢價需求</a></div>
+        <aside class="quote-info"><strong>報價主要受到這些因素影響</strong><ul><li>工作內容與交付檔案</li><li>頁數、尺寸、格式與輸出規格</li><li>設計複雜度與修改輪次</li><li>授權範圍、交期與素材完整度</li></ul><a href="creative-services.html">查看設計服務菜單 →</a></aside>
+      </div>
+    </section>
+    <section class="quote-notice"><div class="shell"><strong>這不是即時報價器。</strong><span>正式價格需確認素材、規格、數量與交期後提供。</span></div></section>
+
+    <section class="section quote-section">
+      <div class="shell quote-layout">
+        <aside class="quote-side"><p class="section-kicker">Before You Start</p><h2>不知道規格也可以填。</h2><p>不確定的欄位可選擇「希望獲得建議」，不需要先研究所有設計與印製術語。</p><a href="creative-services.html">查看設計服務菜單 →</a><a href="pricing.html">查看服務與價格範圍 →</a></aside>
+
+        <form id="quote-form" class="quote-form">
+          <fieldset>
+            <legend><span>01</span>基本資料</legend>
+            <div class="field-grid two-columns">
+              <label>姓名／單位名稱<input id="quote-name" type="text" required placeholder="個人、品牌、社團或公司"></label>
+              <label>聯絡方式<input id="quote-contact" type="text" required placeholder="LINE、Email 或電話"></label>
+            </div>
+            <label>想詢問的服務
+              <select id="quote-type" required><option value="">請選擇</option><option value="creative">品牌與多媒體設計</option></select>
+            </label>
+            <label>專案用途<textarea id="quote-purpose" rows="3" required placeholder="例如：新品牌開幕、招生推廣、活動宣傳、服務銷售頁"></textarea></label>
+          </fieldset>
+
+          <fieldset id="creative-fields" class="conditional-fields" hidden>
+            <legend><span>02A</span>品牌與多媒體需求</legend>
+            <label>需要哪些項目？可複選</label>
+            <div class="quote-checkbox-grid">
+              <label><input type="checkbox" name="creative-items" value="Logo 與品牌識別"><span>Logo 與品牌識別</span></label>
+              <label><input type="checkbox" name="creative-items" value="社群推廣素材"><span>社群推廣素材</span></label>
+              <label><input type="checkbox" name="creative-items" value="一頁式網站"><span>一頁式網站</span></label>
+              <label><input type="checkbox" name="creative-items" value="活動海報／印刷品"><span>活動海報／印刷品</span></label>
+              <label><input type="checkbox" name="creative-items" value="簡報／電子型錄"><span>簡報／電子型錄</span></label>
+              <label><input type="checkbox" name="creative-items" value="短影音／品牌影片"><span>短影音／品牌影片</span></label>
+            </div>
+            <label>希望顧客產生什麼行動？<textarea id="creative-goal" rows="3" placeholder="理解品牌、加入 LINE、報名或詢價"></textarea></label>
+            <div class="field-grid two-columns">
+              <label>品牌素材狀態<select id="creative-brand-status"><option>完全沒有</option><option>有 Logo，沒有完整規範</option><option>已有完整品牌規範</option><option>希望重新設計</option></select></label>
+              <label>文案與圖片狀態<select id="creative-content-status"><option>尚未整理</option><option>已有部分素材</option><option>素材大致完整</option><option>需要協助企劃撰寫</option></select></label>
+            </div>
+            <label>風格、顏色或參考方向<textarea id="creative-style" rows="3" placeholder="描述感覺、顏色、產業或喜歡的案例"></textarea></label>
+            <label>尺寸、頁數或數量<textarea id="creative-spec" rows="3" placeholder="例如：IG 貼文 5 張、簡報 15 頁"></textarea></label>
+          </fieldset>
+
+          <fieldset>
+            <legend><span>03</span>預算、交期與交付</legend>
+            <div class="field-grid two-columns">
+              <label>整體預算<select id="quote-budget" required><option value="">請選擇</option><option>NT$5,000 以下</option><option>NT$5,000–10,000</option><option>NT$10,000–30,000</option><option>NT$30,000–60,000</option><option>NT$60,000 以上</option><option>希望先了解合理範圍</option></select></label>
+              <label>希望完成／收到日期<input id="quote-deadline" type="date" required></label>
+            </div>
+            <label>交付方式或使用平台<input id="quote-location" type="text" required placeholder="例如：只需數位檔案、網站上線、簡報檔案、社群素材"></label>
+            <label>其他需求<textarea id="quote-notes" rows="4" placeholder="急件、發票、原始檔、商用授權或特殊格式"></textarea></label>
+            <label class="consent-field"><input id="quote-consent" type="checkbox" required><span>我了解此表單只用於品牌與多媒體設計需求整理；正式價格需確認素材、規格、交期與修改範圍後提供。</span></label>
+          </fieldset>
+
+          <button class="button button-primary quote-submit" type="submit">產生詢價需求摘要</button>
+          <p id="quote-form-status" class="readiness-form-status" role="alert"></p>
+        </form>
+
+        <section id="quote-result" class="quote-result" hidden aria-live="polite">
+          <div><p class="section-kicker">Quote Request</p><h2>詢價需求已整理完成</h2><p>請檢查內容後複製傳送，正式價格仍需人工確認。</p></div>
+          <div id="quote-result-tags" class="quote-result-tags"></div>
+          <pre id="quote-summary"></pre>
+          <div class="quote-next-step"><strong>正式報價前還會確認</strong><span>工作範圍</span><span>素材品質</span><span>修改輪次</span><span>交付格式</span><span>付款方式</span></div>
+          <div class="result-actions"><button id="copy-quote" class="button button-primary" type="button">複製詢價摘要</button><a class="button button-dark" href="booking.html">預約討論</a><button id="restart-quote" class="button button-outline" type="button">重新填寫</button></div>
+          <p id="quote-copy-status" class="questionnaire-status" role="status"></p>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer compact-footer"><div class="shell footer-bottom">© 2026 夢想成真創業所｜品牌與多媒體設計詢價</div></footer>
+  <script src="script.js"></script>
+</body>
+</html>
