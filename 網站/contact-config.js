@@ -1,9 +1,9 @@
-/*
-  正式上線前，只需要填入下列品牌聯絡資料。
-  LINE 建議使用官方帳號加入好友網址，例如：https://lin.ee/xxxxxxx
-*/
 window.DREAM_MAKERS_CONTACT = {
-  email: "",
-  lineUrl: "",
-  lineLabel: "夢想成真創業所 LINE",
+  name: "閔先生",
+  email: "littlebow273911@hotmail.com",
+  lineId: "littlebow273911",
+  lineUrl: "https://line.me/ti/p/~littlebow273911",
+  lineLabel: "閔先生 LINE",
+  phone: "0955511549",
+  phoneLabel: "0955511549",
 };

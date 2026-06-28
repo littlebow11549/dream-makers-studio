@@ -273,6 +273,7 @@ bookingForm?.addEventListener("submit", (event) => {
 
   const emailAction = $("#email-booking");
   const lineAction = $("#line-booking");
+  const phoneAction = $("#phone-booking");
   const contactPending = $("#contact-pending");
 
   if (contactConfig.email) {
@@ -289,7 +290,13 @@ bookingForm?.addEventListener("submit", (event) => {
     lineAction.hidden = false;
   }
 
-  if (contactConfig.email || contactConfig.lineUrl) {
+  if (contactConfig.phone) {
+    phoneAction.href = `tel:${contactConfig.phone}`;
+    phoneAction.textContent = `撥打 ${contactConfig.phoneLabel || contactConfig.phone}`;
+    phoneAction.hidden = false;
+  }
+
+  if (contactConfig.email || contactConfig.lineUrl || contactConfig.phone) {
     contactPending.hidden = true;
   }
 });

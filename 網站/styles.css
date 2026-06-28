@@ -1772,6 +1772,9 @@ a {
   font-size: 13px;
 }
 .booking-service-note a {
+  display: block;
+  width: fit-content;
+  margin-top: 6px;
   color: #0b68b4;
   font-size: 13px;
   font-weight: 900;
